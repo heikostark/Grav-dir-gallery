@@ -1,0 +1,67 @@
+/* Directory Gallery: everything is scoped to .dir-gallery, nothing leaks into the theme. */
+
+.dir-gallery,
+.dir-gallery * {
+    box-sizing: border-box;
+}
+
+.dir-gallery {
+    display: flex;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.dir-gallery--float-left  { float: left;  margin-right: 15px; margin-bottom: 15px; }
+.dir-gallery--float-right { float: right; margin-left: 15px;  margin-bottom: 15px; }
+
+/* Put this class on any element that must start below a floated gallery. */
+.dir-gallery-clear { clear: both; }
+
+.dir-gallery__item {
+    display: block;
+    overflow: hidden;
+    border-radius: 2px;
+}
+.dir-gallery__item:focus-visible {
+    outline: 3px solid currentColor;
+    outline-offset: 2px;
+}
+.dir-gallery__item img {
+    display: block;
+    max-width: 100%;
+}
+
+/* ---- grid: square thumbnails, width via --dg-item-width ---- */
+.dir-gallery--grid .dir-gallery__item {
+    width: var(--dg-item-width, 25%);
+    padding: 2px;
+}
+.dir-gallery--grid .dir-gallery__item img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+}
+
+/* ---- masonry: justified rows of equal height (--dg-row-height) ---- */
+.dir-gallery--masonry .dir-gallery__item {
+    flex: 1 1 auto;
+    height: var(--dg-row-height, 120px);
+    max-width: 400px;
+    margin: 2px;
+}
+.dir-gallery--masonry .dir-gallery__item img {
+    min-width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+/* spacer: keeps the items of the last row from being stretched across the full width */
+.dir-gallery--masonry::after {
+    content: "";
+    flex-grow: 1000;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .dir-gallery__item img { transition: transform .3s; }
+    .dir-gallery__item:hover img { transform: scale(1.05); }
+}

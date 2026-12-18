@@ -1,0 +1,186 @@
+name: Directory Gallery
+slug: dir-gallery
+type: plugin
+version: 0.2.1
+description: Adds a shortcode for displaying galleries loaded from images in a directory
+icon: picture-o
+author:
+  name: Heiko Stark
+  email: heiko@stark-jena.de
+homepage: https://github.com/heikostark/Grav-dir-gallery
+keywords: grav, plugin, gallery, galleries, lightbox, shortcode
+license: MIT
+
+dependencies:
+  - { name: grav, version: '>=1.7.0' }
+  - { name: shortcode-core, version: '>=5.0.0' }
+
+form:
+  validation: loose
+  fields:
+    enabled:
+      type: toggle
+      label: PLUGIN_ADMIN.PLUGIN_STATUS
+      highlight: 1
+      default: 1
+      options:
+        1: PLUGIN_ADMIN.ENABLED
+        0: PLUGIN_ADMIN.DISABLED
+      validate:
+        type: bool
+
+    defaults_section:
+      type: section
+      title: PLUGIN_DIR_GALLERY.DEFAULTS
+      underline: true
+
+    style:
+      type: select
+      label: PLUGIN_DIR_GALLERY.STYLE
+      help: PLUGIN_DIR_GALLERY.STYLE_HELP
+      default: masonry
+      options:
+        masonry: PLUGIN_DIR_GALLERY.STYLE_MASONRY
+        grid: PLUGIN_DIR_GALLERY.STYLE_GRID
+
+    order:
+      type: select
+      label: PLUGIN_DIR_GALLERY.ORDER
+      help: PLUGIN_DIR_GALLERY.ORDER_HELP
+      default: name
+      options:
+        name: PLUGIN_DIR_GALLERY.ORDER_NAME
+        name-desc: PLUGIN_DIR_GALLERY.ORDER_NAME_DESC
+        date: PLUGIN_DIR_GALLERY.ORDER_DATE
+        date-desc: PLUGIN_DIR_GALLERY.ORDER_DATE_DESC
+        random: PLUGIN_DIR_GALLERY.ORDER_RANDOM
+
+    image_size:
+      type: number
+      label: PLUGIN_DIR_GALLERY.IMAGE_SIZE
+      help: PLUGIN_DIR_GALLERY.IMAGE_SIZE_HELP
+      default: 25
+      size: x-small
+      append: '%'
+      validate:
+        type: int
+        min: 5
+        max: 100
+
+    row_height:
+      type: number
+      label: PLUGIN_DIR_GALLERY.ROW_HEIGHT
+      help: PLUGIN_DIR_GALLERY.ROW_HEIGHT_HELP
+      default: 120
+      size: x-small
+      append: px
+      validate:
+        type: int
+        min: 40
+        max: 600
+
+    images_section:
+      type: section
+      title: PLUGIN_DIR_GALLERY.IMAGES
+      underline: true
+
+    thumbnail_size:
+      type: number
+      label: PLUGIN_DIR_GALLERY.THUMBNAIL_SIZE
+      help: PLUGIN_DIR_GALLERY.THUMBNAIL_SIZE_HELP
+      default: 400
+      size: x-small
+      append: px
+      validate:
+        type: int
+        min: 100
+        max: 1600
+
+    lightbox_max_size:
+      type: number
+      label: PLUGIN_DIR_GALLERY.LIGHTBOX_MAX_SIZE
+      help: PLUGIN_DIR_GALLERY.LIGHTBOX_MAX_SIZE_HELP
+      default: 0
+      size: x-small
+      append: px
+      validate:
+        type: int
+        min: 0
+        max: 10000
+
+    lazy_loading:
+      type: toggle
+      label: PLUGIN_DIR_GALLERY.LAZY_LOADING
+      highlight: 1
+      default: 1
+      options:
+        1: PLUGIN_ADMIN.ENABLED
+        0: PLUGIN_ADMIN.DISABLED
+      validate:
+        type: bool
+
+    lightbox_section:
+      type: section
+      title: PLUGIN_DIR_GALLERY.LIGHTBOX
+      underline: true
+
+    glightbox.touch_navigation:
+      type: toggle
+      label: PLUGIN_DIR_GALLERY.TOUCH_NAVIGATION
+      highlight: 1
+      default: 1
+      options:
+        1: PLUGIN_ADMIN.ENABLED
+        0: PLUGIN_ADMIN.DISABLED
+      validate:
+        type: bool
+
+    glightbox.loop:
+      type: toggle
+      label: PLUGIN_DIR_GALLERY.LOOP
+      highlight: 0
+      default: 0
+      options:
+        1: PLUGIN_ADMIN.ENABLED
+        0: PLUGIN_ADMIN.DISABLED
+      validate:
+        type: bool
+
+    glightbox.zoomable:
+      type: toggle
+      label: PLUGIN_DIR_GALLERY.ZOOMABLE
+      highlight: 1
+      default: 1
+      options:
+        1: PLUGIN_ADMIN.ENABLED
+        0: PLUGIN_ADMIN.DISABLED
+      validate:
+        type: bool
+
+    glightbox.draggable:
+      type: toggle
+      label: PLUGIN_DIR_GALLERY.DRAGGABLE
+      highlight: 1
+      default: 1
+      options:
+        1: PLUGIN_ADMIN.ENABLED
+        0: PLUGIN_ADMIN.DISABLED
+      validate:
+        type: bool
+
+    legacy_section:
+      type: section
+      title: PLUGIN_DIR_GALLERY.COMPATIBILITY
+      underline: true
+
+    legacy_css:
+      type: toggle
+      label: PLUGIN_DIR_GALLERY.LEGACY_CSS
+      help: PLUGIN_DIR_GALLERY.LEGACY_CSS_HELP
+      highlight: 0
+      default: 0
+      options:
+        1: PLUGIN_ADMIN.ENABLED
+        0: PLUGIN_ADMIN.DISABLED
+      validate:
+        type: bool

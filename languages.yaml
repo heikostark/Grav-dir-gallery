@@ -1,0 +1,64 @@
+en:
+  PLUGIN_DIR_GALLERY:
+    DEFAULTS: Defaults
+    STYLE: Style
+    STYLE_HELP: Default layout, can be overridden with style="..." in the shortcode
+    STYLE_MASONRY: Masonry (rows of equal height)
+    STYLE_GRID: Grid (square thumbnails)
+    ORDER: Order
+    ORDER_HELP: Default sort order, can be overridden with order="..." in the shortcode
+    ORDER_NAME: Name (A-Z, natural)
+    ORDER_NAME_DESC: Name (Z-A, natural)
+    ORDER_DATE: Date (oldest first)
+    ORDER_DATE_DESC: Date (newest first)
+    ORDER_RANDOM: Random (stable per gallery)
+    IMAGE_SIZE: Thumbnail width (grid)
+    IMAGE_SIZE_HELP: Width of one thumbnail in percent of the gallery width
+    ROW_HEIGHT: Row height (masonry)
+    ROW_HEIGHT_HELP: Height of one row in pixels
+    IMAGES: Images
+    THUMBNAIL_SIZE: Thumbnail size (grid)
+    THUMBNAIL_SIZE_HELP: Edge length of the square thumbnails in pixels. A 2x version is generated for high-resolution screens.
+    LIGHTBOX_MAX_SIZE: Maximum lightbox image size
+    LIGHTBOX_MAX_SIZE_HELP: Longest edge in pixels. 0 serves the original files.
+    LAZY_LOADING: Lazy loading
+    LIGHTBOX: Lightbox
+    TOUCH_NAVIGATION: Touch navigation
+    LOOP: Loop
+    ZOOMABLE: Zoom
+    DRAGGABLE: Drag
+    COMPATIBILITY: Compatibility
+    LEGACY_CSS: Legacy CSS helpers
+    LEGACY_CSS_HELP: Loads the former global classes .image, .image-left, .image-right and .clear-float
+de:
+  PLUGIN_DIR_GALLERY:
+    DEFAULTS: Voreinstellungen
+    STYLE: Stil
+    STYLE_HELP: Standard-Layout, per style="..." im Shortcode überschreibbar
+    STYLE_MASONRY: Masonry (Zeilen gleicher Höhe)
+    STYLE_GRID: Raster (quadratische Vorschaubilder)
+    ORDER: Sortierung
+    ORDER_HELP: Standard-Sortierung, per order="..." im Shortcode überschreibbar
+    ORDER_NAME: Name (A-Z, natürlich)
+    ORDER_NAME_DESC: Name (Z-A, natürlich)
+    ORDER_DATE: Datum (älteste zuerst)
+    ORDER_DATE_DESC: Datum (neueste zuerst)
+    ORDER_RANDOM: Zufällig (pro Galerie stabil)
+    IMAGE_SIZE: Breite der Vorschaubilder (Raster)
+    IMAGE_SIZE_HELP: Breite eines Vorschaubilds in Prozent der Galeriebreite
+    ROW_HEIGHT: Zeilenhöhe (Masonry)
+    ROW_HEIGHT_HELP: Höhe einer Zeile in Pixeln
+    IMAGES: Bilder
+    THUMBNAIL_SIZE: Größe der Vorschaubilder (Raster)
+    THUMBNAIL_SIZE_HELP: Kantenlänge der quadratischen Vorschaubilder in Pixeln. Für hochauflösende Displays wird zusätzlich eine 2x-Version erzeugt.
+    LIGHTBOX_MAX_SIZE: Maximale Bildgröße in der Lightbox
+    LIGHTBOX_MAX_SIZE_HELP: Längste Kante in Pixeln. 0 liefert die Originaldateien aus.
+    LAZY_LOADING: Verzögertes Laden (Lazy Loading)
+    LIGHTBOX: Lightbox
+    TOUCH_NAVIGATION: Touch-Navigation
+    LOOP: Endlosschleife
+    ZOOMABLE: Zoom
+    DRAGGABLE: Ziehen
+    COMPATIBILITY: Kompatibilität
+    LEGACY_CSS: Alte CSS-Hilfsklassen
+    LEGACY_CSS_HELP: Lädt die früheren globalen Klassen .image, .image-left, .image-right und .clear-float

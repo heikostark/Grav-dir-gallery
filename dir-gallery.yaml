@@ -1,0 +1,22 @@
+enabled: true
+
+# Defaults, each can be overridden per gallery in the shortcode
+style: masonry            # masonry | grid
+order: name               # name | name-desc | date | date-desc | random
+image_size: 25            # grid: width of a thumbnail in percent (shortcode: image-size or columns)
+row_height: 120           # masonry: row height in px (shortcode: row-height)
+
+# Image processing
+thumbnail_size: 400       # grid: edge length of the (square) thumbnails in px
+lightbox_max_size: 0      # 0 = serve the original, otherwise longest edge in px
+lazy_loading: true        # loading="lazy" on thumbnails
+
+# GLightbox options
+glightbox:
+  touch_navigation: true
+  loop: false
+  zoomable: true
+  draggable: true
+
+# Load the old global helper classes (.image, .image-left, .image-right, .clear-float)
+legacy_css: false

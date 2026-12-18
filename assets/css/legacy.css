@@ -1,0 +1,28 @@
+/*
+ * Former global rules of custom.css. They affect the whole site, so they are
+ * only loaded when "legacy_css: true" is set in the plugin configuration.
+ */
+img { max-width: 100%; }
+
+.image {
+    padding: 5px;
+    border: 1px solid #e8e8e8;
+}
+
+.image-right {
+    float: right !important;
+    margin-top: 5px;
+    padding: 5px;
+    margin-left: 10px;
+    border: 1px solid #e8e8e8;
+}
+
+.image-left {
+    float: left !important;
+    margin-top: 5px;
+    padding: 5px;
+    margin-right: 10px;
+    border: 1px solid #e8e8e8;
+}
+
+.clear-float { clear: both; }

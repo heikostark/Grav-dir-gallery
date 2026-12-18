@@ -1,0 +1,21 @@
+{
+  "name": "dir-gallery",
+  "type": "grav-plugin",
+  "description": "Adds a shortcode for displaying galleries loaded from images in a directory",
+  "keywords": ["grav", "plugin", "gallery", "shortcode", "lightbox"],
+  "homepage": "https://github.com/heikostark/Grav-dir-gallery",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "Heiko Stark",
+      "email": "heiko@stark-jena.de",
+      "role": "Developer"
+    }
+  ],
+  "require": {
+    "php": ">=7.3.6"
+  },
+  "scripts": {
+    "test": "php tests/run.php"
+  }
+}

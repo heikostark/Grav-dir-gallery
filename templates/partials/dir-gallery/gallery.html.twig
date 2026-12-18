@@ -1,0 +1,14 @@
+{# Directory Gallery. Copy this file to your theme (templates/partials/dir-gallery/) to customise the markup. #}
+<div id="{{ gallery_id|e }}" class="{{ classes|e }}" style="{{ inline_style|e }}" data-dir-gallery="{{ gallery_id|e }}" data-dir-gallery-options="{{ lightbox_options|json_encode|e }}">
+{% for image in items %}
+    {% set link_attrs = image.title ? ' data-title="' ~ image.title|e ~ '"' : '' %}
+    {% set link_attrs = link_attrs ~ (image.description ? ' data-description="' ~ image.description|e ~ '"' : '') %}
+    {% set img_attrs = image.srcset ? ' srcset="' ~ image.srcset|e ~ '"' : '' %}
+    {% set img_attrs = img_attrs ~ (image.width ? ' width="' ~ image.width|e ~ '" height="' ~ image.height|e ~ '"' : '') %}
+    {% set img_attrs = img_attrs ~ (image.title ? ' title="' ~ image.title|e ~ '"' : '') %}
+    {% set img_attrs = img_attrs ~ (lazy ? ' loading="lazy" decoding="async"' : '') %}
+    <a class="dir-gallery__item" href="{{ image.href|e }}" data-gallery="{{ gallery_id|e }}" aria-label="{{ image.label|e }}"{{ link_attrs|raw }}>
+        <img src="{{ image.src|e }}" alt="{{ image.alt|e }}"{{ img_attrs|raw }}>
+    </a>
+{% endfor %}
+</div>
